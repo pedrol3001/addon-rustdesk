@@ -7,6 +7,8 @@
 
 bashio::log.info "Starting Rustdesk hbbs..."
 
-export RUST_LOG="$(bashio::config 'log_level')"
+RUST_LOG="$(bashio::config 'log_level')"
+
+export RUST_LOG
 
 exec /usr/bin/hbbs
